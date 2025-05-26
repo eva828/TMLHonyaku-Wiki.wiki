@@ -27,6 +27,8 @@ Mod一覧で「External Localizer」の「Click to open config」をクリック
 Enable Localizer: On  
 Language Key: ja-JP  
 
+aa
+
 ## 翻訳に参加する
 
 自力で翻訳して遊びたい方、TMLHonyakuに参加したい方は以下のページを参考にしてください。
